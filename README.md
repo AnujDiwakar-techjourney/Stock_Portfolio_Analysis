@@ -28,7 +28,7 @@ Stock_Portfolio_Analysis/
 
 ## How to Run
 ```bash
-git clone https://github.com/<your-username>/Stock_Portfolio_Analysis.git
+git clone https://github.com/<AnujDiwakar-techjourney>/Stock_Portfolio_Analysis.git
 cd Stock_Portfolio_Analysis
 python -m venv venv
 source venv/Scripts/activate   # Git Bash on Windows
@@ -83,4 +83,4 @@ riskier stocks, demonstrating a real diversification benefit.
 - Add a price forecasting model (ARIMA/Prophet) as a stretch goal
 
 ## Author
-[Your Name] — [LinkedIn] — [Email]
+Anuj Diwakar —>  [anujdiwakar745@gmail.com]
